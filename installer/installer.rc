@@ -1,0 +1,15 @@
+#include "resource.h"
+#include "payload_rc_path.h"
+
+#ifdef HAVE_APP_ICON
+IDI_APP_ICON ICON "assets/sh3de.ico"
+#endif
+
+IDR_BG_JPG   RCDATA "assets/installer_bg.jpg"
+IDR_LOGO_PNG RCDATA "assets/sh3_definitive_logo.png"
+
+#ifndef SH3DE_UNINSTALLER_ONLY
+#ifdef PAYLOAD_ZIP_FILE
+IDR_PAYLOAD_ZIP RCDATA PAYLOAD_ZIP_FILE
+#endif
+#endif

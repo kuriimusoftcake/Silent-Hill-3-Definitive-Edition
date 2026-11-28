@@ -1,0 +1,4 @@
+#pragma once
+
+@SH3DE_ICON_DEFINE@
+@SH3DE_PAYLOAD_DEFINE@
