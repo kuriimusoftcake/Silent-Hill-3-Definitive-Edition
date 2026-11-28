@@ -853,6 +853,7 @@ static const ComEntry kDiVt[] = {
 
 SH3_WINAPI(di_DirectInput8Create, "DirectInput8Create", 5) {
     SDL_InitSubSystem(SDL_INIT_GAMEPAD);
+    SDL_AddGamepadMappingsFromFile("gamecontrollerdb.txt");
     SDL_PumpEvents();
     SDL_UpdateGamepads();
     MEM32(ARG(3)) = com_new(com_vtable(kDiVt, static_cast<int>(sizeof(kDiVt) / sizeof(kDiVt[0]))), 8);
