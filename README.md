@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="[https://img.shields.io/badge/Platform-Windows%2010%2F11%20(x64)-1a1a1a?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(x64)-1a1a1a?style=for-the-badge&logo=windows&logoColor=white)" alt="Windows x64" />
-  <img src="[https://img.shields.io/badge/Graphics-DirectX%2012-9e1f14?style=for-the-badge](https://img.shields.io/badge/Graphics-DirectX%2012-9e1f14?style=for-the-badge)" alt="DirectX 12" />
-  <a href="[https://discord.gg/M8J6cWfM6p](https://discord.gg/M8J6cWfM6p)">
-    <img src="[https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)" alt="Join Discord" />
+  <img src="https://img.shields.io/badge/Platform-Windows_10_&_11_(x64)-1a1a1a?style=for-the-badge" alt="Windows x64" />
+  <img src="https://img.shields.io/badge/Graphics-DirectX_12-9e1f14?style=for-the-badge" alt="DirectX 12" />
+  <a href="https://discord.gg/M8J6cWfM6p">
+    <img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord" />
   </a>
 </p>
 
