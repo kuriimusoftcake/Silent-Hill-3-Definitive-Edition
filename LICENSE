@@ -1,58 +1,73 @@
                SILENT HILL 3: DEFINITIVE EDITION
                     SOURCE-AVAILABLE LICENSE
-                         Version 1.1
+                         Version 1.2
 
  Copyright (c) 2026 heather.masonn (kuriimusoftcake / detachedstar / nyeowie)
                       All Rights Reserved.
 
                       TERMS AND CONDITIONS
 
-1. Purpose of Public Availability.
+1. Purpose of Public Distribution.
 
-  This repository is made PUBLICLY VIEWABLE for the sole purposes of
-transparency and allowing others to verify that the Software is free of
-malicious code. Public visibility of this source code does NOT constitute
-an offer, grant, or implication of any license to use, copy, modify,
-reuse, or redistribute it beyond what is expressly permitted in Section 2.
+  This repository and any associated releases are made available to the
+public solely for the distribution of compiled installer and patch
+binaries for personal use, and to provide transparency regarding the
+project's legitimacy (e.g. through published checksums, virus-scan
+results, or other verification means made available by the copyright
+holder). The source code, scripts, shaders, installer code, patch code,
+and build tooling for the Software are NOT publicly available and are
+maintained privately by the copyright holder. Public availability of any
+compiled binary, release, or documentation does NOT constitute an offer,
+grant, or implication of any license to use, copy, modify, reuse,
+decompile, reverse-engineer, or redistribute it beyond what is expressly
+permitted in Section 3.
 
 2. Reservation of Rights.
 
-  This repository and all original source code, scripts, shaders,
-installer code, patch code, documentation, and custom assets contained
-herein (collectively, the "Software") are protected by copyright law and
+  All original source code, scripts, shaders, installer code, patch
+code, documentation, and custom assets comprising Silent Hill 3:
+Definitive Edition (collectively, the "Software"), whether or not
+currently publicly hosted, are protected by copyright law and
 international treaties. This is a SOURCE-AVAILABLE project, NOT
-open-source software. Except for the limited permissions expressly
-granted in Section 3, the copyright holder reserves all rights, title,
-and interest in and to the Software.
+open-source software, and the Software's source is not publicly
+distributed. Except for the limited permissions expressly granted in
+Section 3, the copyright holder reserves all rights, title, and interest
+in and to the Software.
 
 3. Limited Permitted Use.
 
   You are granted a limited, non-exclusive, revocable, non-transferable
 right to:
 
-    a) View and inspect the source code publicly hosted in this
-    repository for transparency, security auditing, and educational
-    review only; and
+    a) Download and run the compiled installer and patch binaries
+    published by the copyright holder, solely for your own personal,
+    private, non-commercial use, without publishing, sharing,
+    redistributing, or otherwise making those binaries available to any
+    other person; and
 
-    b) Download and compile the Software locally on your own machine
-    solely for your own personal, private, non-commercial use, without
-    publishing, sharing, or distributing the compiled result to any
-    other person.
+    b) View any documentation, release notes, or public-facing materials
+    the copyright holder chooses to publish, for informational and
+    transparency purposes only.
 
-  GitHub users may view and fork this repository strictly as permitted
-by the GitHub Terms of Service; however, forking, starring, or cloning
-does NOT grant any right to modify, redistribute, reuse, publish
-derivative works, or incorporate any part of the Software into another
-project, whether that project is free, paid, or donation-funded.
+  No right is granted to view, access, extract, decompile, reverse
+engineer, or reconstruct the Software's source code. GitHub users may
+interact with any publicly hosted repository (including forking,
+starring, or cloning) strictly as permitted by the GitHub Terms of
+Service; however, this does NOT grant any right to the Software's source
+code where it is not published, nor any right to modify, redistribute,
+reuse, publish derivative works, or incorporate any part of the Software
+(source or compiled) into another project, whether that project is free,
+paid, or donation-funded.
 
 4. Prohibited Uses.
 
   Without prior express written permission from the copyright holder, you
 may NOT:
 
-    a) Copy, extract, modify, adapt, translate, port, or create
-    derivative works of the Software, in whole or in part, for public
-    release, private release, or distribution of any kind;
+    a) Copy, extract, modify, adapt, translate, port, decompile, reverse
+    engineer, or create derivative works of the Software, in whole or in
+    part, for public release, private release, or distribution of any
+    kind;
 
     b) Redistribute, re-upload, mirror, rehost, or republish the source
     code, installer, patch files, or compiled binaries (whether original
@@ -132,7 +147,7 @@ copyright holder chooses to give.
 
 9. Third-Party Components & Trademarks.
 
-  Third-party libraries and SDKs referenced or used by this project
+  Third-party libraries and SDKs integrated into the compiled Software
 remain subject to their own respective licenses as listed in
 THIRD_PARTY_NOTICES.md.
 
