@@ -15,11 +15,13 @@
   Made by <strong>heather.masonn</strong> (<code>detachedstar</code> / <code>nyeowie</code>)
 </p>
 
+<h2 align="center">NO AI WAS USED WITH THE DEVELOPMENT OF SH3:DE</h2>
+
 ---
 
-Been working on this for a while now, and it's finally ready! **Silent Hill 3: Definitive Edition** brings the original 2003 PC version of Silent Hill 3 over to native Windows x64 and DirectX 12 with high/uncapped FPS, modern upscaling, optional ray tracing, an over-the-shoulder camera toggle and reworked HD UI.
+Been working on this for a while now, and it's finally ready! **Silent Hill 3: Definitive Edition** brings the original 2003 PC version of Silent Hill 3 over to native Windows x64 and DirectX 12 with high/uncapped FPS, native ultrawide support, modern upscaling, optional ray tracing, an over-the-shoulder camera toggle, HD audio & voices, and a reworked HD UI.
 
-> **Heads up!!!** There are **zero** copyrighted Konami files or game assets in this download. The installer checks your own 2003 PC copy of Silent Hill 3 and patches it locally. Your `data\` and `savedata\` folders are never touched or deleted.
+> **Heads up!!!** There are **zero** copyrighted Konami files or game assets in this download. The launcher checks your own 2003 PC copy of Silent Hill 3 and patches it locally. Your `data\` and `savedata\` folders are never touched or deleted.
 
 <p align="center">
   <img src="assets/announcement_page1.png" alt="Silent Hill 3: Definitive Edition Overview" width="820" />
@@ -27,13 +29,9 @@ Been working on this for a while now, and it's finally ready! **Silent Hill 3: D
 
 ## Download
 
-Grab **`SH3DE_Setup.exe`** from the **Releases** tab on the right side of this page.
+Grab **`SH3DE_Launcher.exe`** from the **Releases** tab on the right side of this page.
 
-| File | Size | SHA-256 |
-| :--- | :--- | :--- |
-| `SH3DE_Setup.exe` | 106.27 MB (111,429,120 bytes) | `C45372DDACEA153028711359A8CFE23B9D0CC5CF6B5D22EC6449964777DDC7B9` |
-
-Everything is packed into that one installer.
+That single launcher handles everything: first-time install, HD audio & voice packs, repair, uninstall, and automatic updates for both the game and the launcher itself.
 
 ## What You Need
 
@@ -42,22 +40,22 @@ Everything is packed into that one installer.
    * DXR-capable GPU if you want to turn on Ray Tracing (optional)
    * NVIDIA RTX GPU if you want DLSS, DLAA, Reflex, or DLSS Frame Gen (optional)
    * AMD FSR and FSR Frame Gen are bundled in too
-3. **Microsoft Visual C++ 2015–2022 Redistributable (x64)** (required, otherwise Windows will complain about missing `VCRUNTIME140.dll` / `MSVCP140.dll`)
+3. **Microsoft Visual C++ 2015-2022 Redistributable (x64)** (required by the game, otherwise Windows will complain about missing `VCRUNTIME140.dll` / `MSVCP140.dll`)
    * Direct link from Microsoft: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 4. **Your own 2003 PC copy of Silent Hill 3** with `sh3.exe` and the `data\` folder (works with Retail and compatible No-CD builds)
+5. **Internet connection** for the first install and checking updates (offline play works fine once installed)
 
 ## How to Install
 
-1. Download **`SH3DE_Setup.exe`** from **Releases** (you can check the SHA-256 hash above if you want to be 100% sure).
-2. Double-click **`SH3DE_Setup.exe`** to open the setup.
-   * Because this is an unsigned community project, Windows might pop up *"Windows protected your PC."* That's completely normal for unsigned indie `.exe` files. Check the SHA-256 if you want, then click **More info → Run anyway**.
-3. Pick your main **Silent Hill 3 (2003 PC)** folder. The installer auto-checks common paths and makes sure `sh3.exe` and `data\` are actually there.
-4. Check the two options before installing:
-   * **Create Desktop Shortcut** (on by default)
-   * **Keep original `sh3.exe` untouched** (off by default)
-     * **Unchecked:** Backs up your original `sh3.exe` as `sh3_orig.exe` and installs Definitive Edition as `sh3.exe`. Best option if you use Medal.tv so it detects the game properly.
-     * **Checked:** Leaves your original `sh3.exe` alone and installs Definitive Edition right next to it as `SH3_Definitive.exe`.
-5. Hit **INSTALL**, wait a couple seconds for it to patch and extract everything, and click **LAUNCH GAME** (or use the Desktop shortcut).
+1. Download **`SH3DE_Launcher.exe`** from **Releases**.
+2. Double-click **`SH3DE_Launcher.exe`** to open the launcher.
+   * Because this is an unsigned community project, Windows might pop up *"Windows protected your PC."* That's completely normal for unsigned indie `.exe` files. Click **More info -> Run anyway**.
+3. Click **INSTALL** (or **Install / Repair**) and pick your main **Silent Hill 3 (2003 PC)** folder. The launcher auto-checks common paths and makes sure `sh3.exe` and `data\` are actually there.
+4. Click **Install / Patch** and wait for it to finish.
+   * On a fresh install, the launcher downloads and verifies the core files plus the **HD Audio Enhancement Pack v4.0.1** and **HD Voice Collection Pack v6.7.2**.
+   * Your original `sh3.exe` is backed up as `sh3_orig.exe`, the game is patched locally, and a Desktop shortcut is created for you.
+   * Future game updates only grab the small core update (no re-downloading the HD audio packs), and the launcher updates itself automatically when a new launcher build drops.
+5. Hit **PLAY** (or launch from your Desktop shortcut).
 
 ## What's Inside & Controls
 
@@ -65,32 +63,30 @@ Everything is packed into that one installer.
   <img src="assets/announcement_page2.png" alt="Silent Hill 3: Definitive Edition Features" width="820" />
 </p>
 
-* **Native x64 + DirectX 12 Engine:** High/uncapped FPS, widescreen support, and HD UI & splash screens.
+* **Dedicated Launcher & Auto-Updater:** Live patch notes from GitHub, quick Settings tab for `sh3_definitive.ini`, one-click Install / Repair / Uninstall, automatic game + launcher updates, and an in-game Main Menu update prompt.
+* **Native x64 + DirectX 12 Engine:** High/uncapped FPS, native ultrawide (21:9) Hor+ scaling, HDR output, and HD UI & splash screens.
 * **Upscaling & Ray Tracing:** NVIDIA DLSS, DLAA, Reflex, and DLSS Frame Generation, AMD FSR and FSR Frame Generation, plus optional DXR Ray Tracing (Shadows, Ambient Occlusion, and Reflections).
-* **Camera Modes:** The game starts in **Classic Camera** by default. Switch it in Options all you want to flip between **Classic Camera** and **Over-the-Shoulder (OTS) Camera**.
-* **UI Modes:** You can switch between the **Modern Definitive UI** and the **Classic Original UI** in Options. Classic Options also has its own **Definitive Options** page so you never lose access to the new settings.
+* **HD Audio & Voices:** Clean 44.1 kHz audio with the **Enhanced Audio Pack v4.0.1** and **HD Voice Collection Pack v6.7.2** automatically unpacked on install.
+* **Camera Modes:** The game starts in **Classic Camera** by default. Switch it anytime in the launcher or in-game Options to flip between **Classic Camera** and **Over-the-Shoulder (OTS) Camera**.
+* **UI Modes:** Switch between the **Modern Definitive UI** and the **Classic Original UI** in the launcher or in-game Options. Classic Options also has its own **Definitive Options** page so you never lose access to the new settings.
+* **Modern Controls:** PlayStation and Xbox controller presets, customizable Keyboard and Controller keybinds, D-Pad Quick Slots, and sidestepping without aiming.
 * **Config File:** All your settings save automatically to `sh3_definitive.ini` inside your game folder.
 
 ## Quick Troubleshooting & Notes
 
 ### Missing `VCRUNTIME140.dll` or `MSVCP140.dll`
-Just install the [Microsoft Visual C++ 2015–2022 Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe) and launch the game again.
+Just install the [Microsoft Visual C++ 2015-2022 Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe) and launch the game again.
 
 ### Medal.tv Not Picking Up the Game
-Make sure **"Keep original `sh3.exe` untouched"** stays unchecked during setup so it runs as `sh3.exe` with the original Silent Hill 3 metadata. If Medal still doesn't hook DX12 on the first launch, turn on **Advanced Window Capture** in Medal or run Medal as Administrator.
+The launcher patches `sh3.exe` directly with the original Silent Hill 3 metadata so Medal detects it out of the box. If Medal still doesn't hook DX12 on the first launch, turn on **Advanced Window Capture** in Medal or run Medal as Administrator.
 
 ### Discord Showing "Silent Hunter III"
-Discord's built-in game list maps `sh3.exe` to *Silent Hunter III* and doesn't have *Silent Hill 3* in it (and this release intentionally doesn't include Discord Rich Presence). If that bugs you:
-* Check **"Keep original `sh3.exe` untouched"** during setup so it runs as `SH3_Definitive.exe`, then add it manually under **Discord → Settings → Registered Games**, or
-* Turn off game activity in Discord settings.
+Discord's built-in game list maps `sh3.exe` to *Silent Hunter III* and doesn't have *Silent Hill 3* in it (and this release intentionally doesn't include Discord Rich Presence). If that bugs you, you can turn off Game Activity in Discord settings.
 
 ### Antivirus Warnings
-Since it's an unsigned self-extracting patcher, some antivirus scanners can throw a false positive. You can verify your file matches the exact SHA-256 above in PowerShell:
-
-```powershell
-Get-FileHash .\SH3DE_Setup.exe -Algorithm SHA256
+Since it's an unsigned community launcher and patcher, some antivirus scanners can throw a false positive. This project is NOT a virus, we're actively working on the false positives by contacting the companies.
 ```
 
 ## Uninstalling
 
-Just run **`Uninstall_SH3DE`** in your Silent Hill 3 folder. It removes all Definitive Edition files and puts your `sh3_orig.exe` right back to `sh3.exe` without touching `data\` or `savedata\`.
+Open **`SH3DE_Launcher.exe`** and click **Uninstall** (or run **`SH3DE_Uninstall.exe`** directly in your Silent Hill 3 folder). It removes all Definitive Edition files and puts your `sh3_orig.exe` right back to `sh3.exe` without touching `data\` or `savedata\`.
